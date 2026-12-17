@@ -1,8 +1,8 @@
 class Awsp < Formula
   desc "Lightweight cross-shell AWS profile switcher with SSO auto-login"
   homepage "https://github.com/ops4life/awsp"
-  url "https://github.com/ops4life/awsp/archive/refs/tags/v1.16.0.tar.gz"
-  sha256 "ca2484ba26240121b451ecae6e98290060651741fe54134607b519fce32b81ca"
+  url "https://github.com/ops4life/awsp/archive/refs/tags/v1.16.1.tar.gz"
+  sha256 "f6399f61befd5ffb292d05b49920e0b7e3dc302d6df546844c8ae65364e0e00b"
   license "MIT"
 
   def install
